@@ -1,0 +1,6 @@
+{
+  "name": "NoteSwift Summarizer",
+  "description": "An AI-powered tool to summarize your notes and PDFs instantly with customizable length.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
